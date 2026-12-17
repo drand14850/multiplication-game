@@ -112,6 +112,7 @@ describe("kid accounts", () => {
 
     await user.click(screen.getByRole("button", { name: /Switch player/ }));
     expect(screen.getByRole("heading", { name: "Hi Leo!" })).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Go to Spelling Zoo" }).getAttribute("href")).toBe("/spelling");
     await user.click(screen.getByRole("button", { name: "Sign out" }));
     expect(await screen.findByRole("button", { name: "Play" })).toBeTruthy();
     expect(backend.session).toBeNull();

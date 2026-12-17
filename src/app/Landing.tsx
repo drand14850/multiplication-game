@@ -136,6 +136,7 @@ export function KidMenu({ name, avatar, onPlay, onSignOut }: { name: string; ava
         <h1>Hi {name}!</h1>
       </div>
       <button type="button" className="btn big" onClick={onPlay}>Keep playing</button>
+      <a className="btn quiet" href="/spelling">Go to Spelling Zoo</a>
       <div className="spacer" />
       <button type="button" className="btn quiet" onClick={onSignOut}>Sign out</button>
       <p className="center small">Sign out when you're done on a computer you share.</p>
