@@ -36,12 +36,13 @@ async function signUpKid(user: User, code: string, name: string, password = "tig
 }
 
 describe("front page", () => {
-  it("offers Play, Sign in, Make my account, and a Grown-ups link", async () => {
+  it("offers Play, Sign in, Make my account, Spelling Zoo, and a Grown-ups link", async () => {
     render(<App backend={backend} />);
     expect(await screen.findByRole("button", { name: "Play" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Sign in" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Make my account" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Grown-ups" })).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Go to Spelling Zoo" }).getAttribute("href")).toBe("/spelling");
   });
 });
 

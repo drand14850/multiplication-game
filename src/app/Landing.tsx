@@ -24,6 +24,7 @@ export function Landing({ guestAnimals, onPlay, onKidSignIn, onKidSignUp, onGrow
         <button type="button" className="btn quiet grow" onClick={onKidSignUp}>Make my account</button>
       </div>
       <p className="center small">With an account, your animals come with you to any computer.</p>
+      <a className="btn quiet" href="/spelling">Go to Spelling Zoo</a>
       <div className="spacer" />
       <button type="button" className="link" onClick={onGrownUps}>Grown-ups</button>
     </div>
